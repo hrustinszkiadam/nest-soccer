@@ -1,9 +1,9 @@
 import { Module } from '@nestjs/common';
-import { DATABASE_CONNECTION } from './lib/constants';
+import { DATABASE_CONNECTION } from './lib/definitions';
 import { ConfigService } from '@nestjs/config';
 import { Pool } from 'pg';
 import { drizzle } from 'drizzle-orm/node-postgres';
-import * as schema from './schema';
+import * as schema from './lib/schema';
 
 @Module({
   providers: [

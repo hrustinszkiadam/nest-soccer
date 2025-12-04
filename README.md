@@ -54,3 +54,9 @@ Az adatbázis seedelése csak fejlesztési környezetben támogatott. Futtasd a 
 ```bash
 npm run db:seed
 ```
+
+Ha szeretnénk több adatot seedelni, megadhatjuk a sorok mennyiségét argumentumként:
+
+```bash
+npm run db:seed 100
+```
